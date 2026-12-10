@@ -1,0 +1,28 @@
+{
+  "totalMatched": 1,
+  "returned": 1,
+  "agents": [
+    {
+      "bcId": "bc-fb02f5e7-633a-5eff-a379-6aba244df801",
+      "name": "Export cli repo agents",
+      "branchName": null,
+      "repoUrl": "https://github.com/VictorM21/cli",
+      "status": "RUNNING",
+      "setupStatus": null,
+      "source": "internal",
+      "visibility": "user",
+      "originalModelName": null,
+      "owningUser": 326286504,
+      "owningServiceAccount": null,
+      "isArchived": false,
+      "isKilled": false,
+      "createdAtMs": 1796917587711,
+      "updatedAtMs": 1796917599514,
+      "lastMessageActivityAtMs": 1796917587767,
+      "privateWorkerId": null,
+      "usePrivateWorker": false,
+      "sourceDetails": null,
+      "url": "https://cursor.com/agents/bc-fb02f5e7-633a-5eff-a379-6aba244df801"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "bcId": "bc-fb02f5e7-633a-5eff-a379-6aba244df801",
+    "step": "batch-fetch-details",
+    "includeTranscripts": true,
+    "error": "not found or not accessible",
+    "note": "Listed by list-cloud-agents but batch-fetch-details returned 0 available; agent is the current RUNNING export run."
+  }
+]
